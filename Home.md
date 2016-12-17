@@ -33,5 +33,5 @@ GET /{document type}/search?q=some+search+terms&category=1,5,42&color=red,blue
 The result would contain documents that
  - contain the words "some", "search" and "terms"
  - **and** belong to category 1, 5 **or** 42 
- - **and** have the color **red** or **blue**
+ - **and** have the color `red` **or** `blue`
 
